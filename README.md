@@ -58,6 +58,7 @@ From [godelterminal.com/pricing](https://godelterminal.com/pricing/), checked 20
 
 - Every referral code (`TAKE30`, GET30, SHKRELI, NEWUSER and the rest) unlocks the same 30% tier. No circulating code gives more.
 - Pages advertising 40%, 75% or "up to 80% off" describe discounts that do not exist. [Which codes work, fact-checked](https://www.godelpromo.com/promo-codes/).
+- [TAKE30 explained in 30 seconds](https://www.youtube.com/watch?v=TjTQIn9DfLw) - Short video showing both prices and the real annual checkout.
 
 ## Commands
 
